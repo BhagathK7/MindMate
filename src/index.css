@@ -1,0 +1,55 @@
+:root {
+  --bg-color: #f8f7f4;
+  --text-color: #2d2d2d;
+  --accent-color: #2d6a4f;
+  --card-bg: #ffffff;
+  --btn-color: #40916c;
+  --highlight: #b7e4c7;
+
+  --green-dark: #081c15;
+  --green-deep: #1b4332;
+  --green-forest: #2d6a4f;
+  --green-mint: #40916c;
+  --green-bright: #52b788;
+  --green-soft: #74c69d;
+  --green-light: #95d5b2;
+  --green-verylight: #b7e4c7;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0d2017;          
+  --text-color: #e4f1e7;
+  --card-bg: #1b4332;          
+  --btn-color: #52b788;       
+  --highlight: #2d6a4f;        
+}
+[data-theme="light"] {
+  --bg-color: #b8ebd3;          
+  --text-color: #020202;
+  --card-bg: #1b4332;          
+  --btn-color: #52b788; 
+  -webkit-text-fill-color: #000000;      
+  --highlight: #2d6a4f;        
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  background-image: radial-gradient(circle at top left, rgba(81, 131, 104, 0.15), transparent 60%);
+  transition: background 0.3s, color 0.3s;
+}
+
+
+#about, #contact {
+  scroll-margin-top: 100px;
+}
+#contact {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 8px;
+}
